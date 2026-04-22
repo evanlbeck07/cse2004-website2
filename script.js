@@ -307,7 +307,7 @@ async function getCityFromCoordinates(lat, lon) {
  * Takes sport and user's city, returns the closest team object from teamsData
  */
 async function getClosestTeamViaAI(sport, userCity) {
-    const groqApiKey = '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';
+    const groqApiKey = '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';
     const prompt = `A user is in ${userCity}. Which ${sport} team is geographically closest to them? Respond with ONLY the exact official team name, nothing else.`;
 
     try {
@@ -447,7 +447,7 @@ async function generateAndDisplayRoast() {
  * Intensity levels: mild (gentle), medium (moderate), savage (harsh)
  */
 async function generateRoastViaAI(sport, team, intensity) {
-    const groqApiKey = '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';
+    const groqApiKey = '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';
     
     // Build intensity-based prompt
     let intensityGuide = '';
