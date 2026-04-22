@@ -307,7 +307,7 @@ async function getCityFromCoordinates(lat, lon) {
  * Takes sport and user's city, returns the closest team object from teamsData
  */
 async function getClosestTeamViaAI(sport, userCity) {
-    const groqApiKey = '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';
+    const groqApiKey = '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';
     const prompt = `A user is in ${userCity}. Which ${sport} team is geographically closest to them? Respond with ONLY the exact official team name, nothing else.`;
 
     try {
